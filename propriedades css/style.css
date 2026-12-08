@@ -1,0 +1,107 @@
+.bicicleta {
+  height: 600px;
+  background-color: lightblue;
+  background-image: url("./img/bicicleta.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  /*background: lightblue url("./img/bicicleta.jpg) no-repeat cover center top;*/
+  display: flex;
+}
+
+h1 {
+  margin: auto;
+  background: white;
+  padding: 1rem 2rem;
+}
+
+.pattern {
+  height: 300px;
+  background-color: lightcoral;
+  background-image: url("./img/pattern.svg");
+  background-repeat: repeat;
+  /* background-size: 500px; */
+}
+
+.linear {
+  height: 200px;
+  background-image: linear-gradient(
+    to right,
+    lightblue 0%,
+    lightcoral 10%,
+    blue 20%,
+    green 30%
+  );
+}
+
+.radial {
+  height: 200px;
+  background-image: radial-gradient(blue, red, green);
+}
+
+a {
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  background-color: #caf;
+  color: #217;
+  transition: 0.3s;
+}
+
+a:hover {
+  background: #adf;
+  color: #147;
+}
+
+a:focus {
+  background-color: #cfa;
+  color: #371;
+  /* outline: none;
+   border: 2px solid red;*/
+}
+
+a:active {
+  background: #ffa;
+  color: #761;
+}
+
+/*a:visited {
+  background: #fda;
+  color: #731;
+}*/
+
+.lista1 li:first-child {
+  background-color: #caf;
+}
+.lista1 li:last-child {
+  background-color: #cfa;
+}
+.lista1 li:nth-child(4) {
+  background-color: #371;
+}
+
+.lista2 li:nth-child(even) {
+  background: #217;
+}
+
+.lista2 li:nth-child(3n) {
+  background: #147;
+}
+.lista3 li:not(:first-child, :last-child, .terceiro) {
+  background: #caf;
+}
+
+h2:not(.contato) {
+  text-decoration: underline;
+}
+
+h1 ::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 4px;
+  background: #caf;
+  margin-right: 10px;
+}
