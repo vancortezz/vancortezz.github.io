@@ -24,7 +24,6 @@
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  align-content: center;
   gap: 12px;
   padding-bottom: 30px;
   margin-right: auto;
@@ -35,6 +34,10 @@
   align-items: center;
   justify-items: center;
   margin-right: 20px;
+}
+.footer-item span,
+a {
+  font-size: 1.5rem;
 }
 
 .footer-contato li a {
@@ -62,10 +65,10 @@
     min-width: 0;
     justify-items: center;
     text-decoration: none;
-    font-size: 1.5rem;
+    font-size: 1.125rem;
   }
   .footer-contato li {
-    font-size: 1.5rem;
+    font-size: 1.125rem;
     overflow-wrap: break-word;
   }
   .footer-contato li a {
