@@ -61,13 +61,19 @@
     grid-template-columns: 1fr 1fr;
     gap: 40px;
   }
-  .introducao h1 {
-    font-size: 2rem;
+  .introducao p {
+    font-size: 1.5rem;
   }
   .introducao h1::before {
     width: 30px;
     height: 10px;
     left: 0px;
+  }
+  .local {
+    font-size: 1.15rem;
+  }
+  .introducao-texto {
+    font-size: 1.15rem;
   }
 }
 @media (max-width: 400px) {
@@ -75,7 +81,7 @@
     grid-template-columns: 1fr;
   }
   .introducao-texto {
-    font-size: 1.25rem;
+    font-size: 1.15rem;
   }
   .introducao img {
     display: none;

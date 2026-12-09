@@ -112,7 +112,7 @@
     position: initial;
     order: 1;
     width: min-content;
-    margin-top: -415px;
+    margin-top: 0px auto;
     text-align: start;
   }
 }
@@ -124,7 +124,35 @@
 }
 
 @media (max-width: 800px) {
-  .quebra-desktop {
-    display: none;
+  .projetos-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .projetos .subtitulo {
+    color: #412612;
+  }
+  .nome-projeto {
+    grid-template-columns: 1fr;
+  }
+  .nome-projeto-texto {
+    font-size: 1.25rem;
+  }
+  h3.nome-projeto-titulo {
+    order: 1;
+  }
+  .nome-projeto-ano {
+    position: initial;
+    order: 2;
+    width: initial;
+    text-align: left;
+  }
+  .nome-projeto-texto {
+    order: 3;
+  }
+  span.nome-projeto-titulo {
+    order: 4;
+  }
+  .nome-projeto-habilidades {
+    order: 5;
   }
 }

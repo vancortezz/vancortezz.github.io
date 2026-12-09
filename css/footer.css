@@ -27,7 +27,6 @@
   align-content: center;
   gap: 12px;
   padding-bottom: 30px;
-  margin-left: 160px;
   margin-right: auto;
 }
 .footer-icone {
@@ -61,6 +60,7 @@
   }
   .footer-contato {
     min-width: 0;
+    justify-items: center;
   }
   .footer-contato li {
     font-size: 1.125rem;
