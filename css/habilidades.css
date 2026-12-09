@@ -12,7 +12,7 @@
 
 .habilidades-container {
   max-width: 1200px;
-  padding: 60px 30px;
+  padding: 120px 20px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -32,19 +32,11 @@
   left: 20px;
 }
 
-.habilidades-texto {
-  font-size: 1.5rem;
-  line-height: 1.33;
-  max-width: 40ch;
-  margin-bottom: 60px;
-  color: #f4c9a3;
-}
-
 .habilidades-lista {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  margin-bottom: 60px;
+  margin-bottom: 30px;
 }
 
 .habilidades li {
@@ -65,5 +57,10 @@
 
   .habilidades .subtitulo {
     color: #d4621a;
+    text-transform: uppercase;
+    justify-self: start;
+  }
+  br {
+    overflow-wrap: none;
   }
 }
