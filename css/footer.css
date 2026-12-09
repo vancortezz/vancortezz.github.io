@@ -25,7 +25,8 @@
   justify-content: flex-start;
   align-items: center;
   gap: 12px;
-  padding-bottom: 30px;
+  padding-bottom: 12px;
+  margin-top: 16px;
   margin-right: auto;
 }
 .footer-icone {
