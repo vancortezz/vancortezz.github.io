@@ -74,6 +74,9 @@
   .introducao {
     grid-template-columns: 1fr;
   }
+  .introducao-texto {
+    font-size: 1.25rem;
+  }
   .introducao img {
     display: none;
   }

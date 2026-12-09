@@ -4,7 +4,7 @@
 }
 .projetos-container {
   max-width: 1200px;
-  padding: 40px 35px;
+  padding: 60px 35px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -14,6 +14,7 @@
 .projetos .subtitulo {
   color: #c25f20;
   align-content: center;
+  overflow-wrap: break-word;
 }
 .nome-projeto {
   display: flex;
@@ -94,9 +95,10 @@
 }
 
 @media (max-width: 800px) {
-  .projetos {
+  .projetos-container {
     grid-template-columns: 1fr;
     gap: 40px;
+    padding: 40px 20px;
   }
   .projetos .subtitulo {
     color: #d09a53;

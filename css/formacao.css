@@ -5,11 +5,11 @@
 
 .formacao-container {
   max-width: 1200px;
-  padding: 60px 20px;
+  padding: 60px 20px 60px 20px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 2fr;
-  gap: 100px;
+  gap: 60px;
   position: relative;
 }
 
@@ -27,18 +27,9 @@
   color: #c25f20;
   max-width: 5ch;
   align-content: center;
+  text-align: center;
 }
 
-.formacao-texto {
-  font-size: 1.5rem;
-  line-height: 1.33;
-  max-width: 40ch;
-  margin-bottom: 60px;
-  color: #f4c9a3;
-}
-.formacao-texto strong {
-  color: #ffffff;
-}
 .faculdade-lista {
   display: flex;
   flex-wrap: wrap;
@@ -47,7 +38,7 @@
 }
 
 .faculdade {
-  flex: 1;
+  flex: 1 1 260px;
   background: #c25f20;
   padding: 20px;
   border-radius: 4px;
@@ -61,7 +52,12 @@
   color: #f4c9a3;
   margin-bottom: 10px;
 }
-
+.faculdade-instituicao {
+  color: #ffffff;
+}
+.faculdade-ano {
+  color: #f4c9a3;
+}
 .faculdade-curso {
   flex: 1;
   font-size: 1.125rem;
@@ -83,7 +79,7 @@
 
 .faculdade-instituicao {
   font-size: 1.125rem;
-  color: #f4c9a3;
+  color: #ffffff;
 }
 
 .cursos {
@@ -131,7 +127,7 @@
   justify-content: space-between;
 }
 
-.curso-ano {
+.faculdade-ano {
   color: #f4c9a3;
 }
 
@@ -142,15 +138,13 @@
     gap: 40px;
   }
 
-  .formacao .subtitulo {
-    color: #ffffff;
-  }
-  .formacao-texto {
-    font-size: 1.25rem;
+  .formacao .subtitulo h2 {
+    color: #c25f20;
   }
 
-  .formacao-extra h3::before {
+  .formacao-extra h2::before {
+    display: none;
     position: initial;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }
 }
