@@ -76,14 +76,3 @@
     font-size: 1.15rem;
   }
 }
-@media (max-width: 400px) {
-  .introducao {
-    grid-template-columns: 1fr;
-  }
-  .introducao-texto {
-    font-size: 1.15rem;
-  }
-  .introducao img {
-    display: none;
-  }
-}
